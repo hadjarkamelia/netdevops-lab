@@ -1,0 +1,7 @@
+backups/
+configs/*/frr.conf
+clab-*/
+*.bak
+.env
+.venv/
+__pycache__/
